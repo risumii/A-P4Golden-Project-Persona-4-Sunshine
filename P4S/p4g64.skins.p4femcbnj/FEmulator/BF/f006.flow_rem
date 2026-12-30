@@ -1,0 +1,642 @@
+// Procedure Index: 108
+void dansi_toire_6_1_hook()
+{
+    int var107;
+    
+    if ( BIT_CHK( 1538 ) == 1 )
+    {
+        commu_gojitu();
+        return;
+    }
+
+    OPEN_MSG_WIN();
+    
+    if ( BIT_CHK( 1551 ) == 1 )
+    {
+        MSG( TOIRE );
+        MSG( YOUJI_NASI );
+        CLOSE_MSG_WIN();
+        return;
+    }
+
+    MSG( TOIRE );
+    SEL_CHK_PAD( 14, 1 );
+    var107 = SEL( TOIRE_SEL );
+    
+    if ( var107 == 0 )
+    {
+        dansi_toire();
+        SOUNDEFFECT_FADE( 30 );
+        CLOSE_MSG_WIN();
+        CALL_FIELD_SAFE( 6, 1, 6, 0 );
+        return;
+    }
+    else 
+    {
+        CLOSE_MSG_WIN();
+        return;
+    }
+
+}
+
+// Procedure Index: 109
+void jyosi_toire_hook()
+{
+    OPEN_MSG_WIN();
+    
+    if ( GET_SOCIAL_STAT_LEVEL( SocialStat.Courage ) == 5 )
+    {
+        MSG( MSG_JYOSI_TOIRE_YUUKIMAX );
+    }
+    else 
+    {
+        MSG( MSG_JYOSI_TOIRE );
+    }
+
+    CLOSE_MSG_WIN();
+}
+
+// Procedure Index: 113
+void dansi_toire_6_2_hook()
+{
+    int var114;
+    
+    if ( BIT_CHK( 1538 ) == 1 )
+    {
+        commu_gojitu();
+        return;
+    }
+
+    OPEN_MSG_WIN();
+    
+    if ( BIT_CHK( 1551 ) == 1 )
+    {
+        MSG( TOIRE );
+        MSG( YOUJI_NASI );
+        CLOSE_MSG_WIN();
+        return;
+    }
+
+    MSG( TOIRE );
+    SEL_CHK_PAD( 14, 1 );
+    var114 = SEL( TOIRE_SEL );
+    
+    if ( var114 == 0 )
+    {
+        dansi_toire();
+        SOUNDEFFECT_FADE( 30 );
+        CLOSE_MSG_WIN();
+        CALL_FIELD_SAFE( 6, 2, 7, 0 );
+        return;
+    }
+    else 
+    {
+        CLOSE_MSG_WIN();
+        return;
+    }
+
+}
+
+
+// Procedure Index: 114
+void dansi_toire_6_3_hook()
+{
+    int var115;
+    
+    if ( BIT_CHK( 1538 ) == 1 )
+    {
+        commu_gojitu();
+        return;
+    }
+
+    OPEN_MSG_WIN();
+    
+    if ( BIT_CHK( 1551 ) == 1 )
+    {
+        MSG( TOIRE );
+        MSG( YOUJI_NASI );
+        CLOSE_MSG_WIN();
+        return;
+    }
+
+    MSG( TOIRE );
+    SEL_CHK_PAD( 14, 1 );
+    var115 = SEL( TOIRE_SEL );
+    
+    if ( var115 == 0 )
+    {
+        dansi_toire();
+        SOUNDEFFECT_FADE( 30 );
+        CLOSE_MSG_WIN();
+        CALL_FIELD_SAFE( 6, 3, 3, 0 );
+        return;
+    }
+    else 
+    {
+        CLOSE_MSG_WIN();
+        return;
+    }
+
+}
+
+
+// Procedure Index: 115
+void dansi_toire_6_4_hook()
+{
+    int var116;
+    
+    if ( BIT_CHK( 1538 ) == 1 )
+    {
+        commu_gojitu();
+        return;
+    }
+
+    OPEN_MSG_WIN();
+    
+    if ( BIT_CHK( 1551 ) == 1 )
+    {
+        MSG( TOIRE );
+        MSG( YOUJI_NASI );
+        CLOSE_MSG_WIN();
+        return;
+    }
+
+    MSG( TOIRE );
+    SEL_CHK_PAD( 14, 1 );
+    var116 = SEL( TOIRE_SEL );
+    
+    if ( var116 == 0 )
+    {
+        dansi_toire();
+        SOUNDEFFECT_FADE( 30 );
+        CLOSE_MSG_WIN();
+        CALL_FIELD_SAFE( 6, 4, 5, 0 );
+        return;
+    }
+    else 
+    {
+        CLOSE_MSG_WIN();
+        return;
+    }
+
+}
+
+
+// Procedure Index: 116
+void dansi_toire_6_5_hook()
+{
+    int var117;
+    
+    if ( BIT_CHK( 1538 ) == 1 )
+    {
+        commu_gojitu();
+        return;
+    }
+
+    OPEN_MSG_WIN();
+    
+    if ( BIT_CHK( 1551 ) == 1 )
+    {
+        MSG( TOIRE );
+        MSG( YOUJI_NASI );
+        CLOSE_MSG_WIN();
+        return;
+    }
+
+    MSG( TOIRE );
+    SEL_CHK_PAD( 14, 1 );
+    var117 = SEL( TOIRE_SEL );
+    
+    if ( var117 == 0 )
+    {
+        dansi_toire();
+        SOUNDEFFECT_FADE( 30 );
+        CLOSE_MSG_WIN();
+        CALL_FIELD_SAFE( 6, 5, 3, 0 );
+        return;
+    }
+    else 
+    {
+        CLOSE_MSG_WIN();
+        return;
+    }
+
+}
+
+
+// Procedure Index: 117
+void dansi_toire_hook()
+{
+    int var118;
+    int var119;
+    CLOSE_MSG_WIN();
+    FADE( FadeType.Smooth, 10 );
+    FADE_SYNC();
+    PLAY_SOUNDEFFECT( 518 );
+    OPEN_MSG_WIN();
+    MSG( TOIRE2 );
+    fld_gameplay_hint();
+    
+    if ( BIT_CHK( 1626 ) == 0 )
+    {
+        BIT_ON( 1626 );
+        var118 = RNG( 99 );
+        
+        if ( var118 < 5 )
+        {
+            var119 = GET_ITEM( ( 768 + 29 ) );
+            SET_ITEM( ( 768 + 29 ), ( var119 + 1 ) );
+            CLOSE_MSG_WIN();
+            OPEN_MSG_WIN();
+            MSG( TOIRE_ITEM_01 );
+        }
+        else if ( var118 < 10 )
+        {
+            var119 = GET_ITEM( ( 768 + 48 ) );
+            SET_ITEM( ( 768 + 48 ), ( var119 + 1 ) );
+            CLOSE_MSG_WIN();
+            OPEN_MSG_WIN();
+            MSG( TOIRE_ITEM_02 );
+        }
+        else if ( var118 < 15 )
+        {
+            var119 = GET_ITEM( ( 768 + 3 ) );
+            SET_ITEM( ( 768 + 3 ), ( var119 + 1 ) );
+            CLOSE_MSG_WIN();
+            OPEN_MSG_WIN();
+            MSG( TOIRE_ITEM_03 );
+        }
+
+    }
+
+}
+
+// Procedure Index: 123
+void fld_gameplay_hint_hook()
+{
+    int var121;
+    int var120;
+    int var123;
+    var121 = 0;
+    _1226:
+    
+    if ( var121 < 0x10 )
+    {
+        var120 = RNG( 380 );
+        
+        if ( var120 < 10 )
+        {
+            
+            if ( BIT_CHK( 2781 ) == 1 )
+            {
+                MSG( TOIRE_TEST );
+                goto _1227;
+            }
+
+            var121 = ( var121 + 1 );
+        }
+        else if ( var120 < 20 )
+        {
+            
+            if ( ( ( GET_SOCIAL_STAT_LEVEL( SocialStat.Knowledge ) >= 2 ) && ( BIT_CHK( 2660 ) == 0 ) ) && ( CHECK_TIME_SPAN( 4, 23, 2, 29 ) == 1 ) )
+            {
+                MSG( TOIRE_HONYAKU );
+                goto _1227;
+            }
+
+            var121 = ( var121 + 1 );
+        }
+        else if ( var120 < 30 )
+        {
+            
+            if ( ( ( GET_SOCIAL_STAT_LEVEL( SocialStat.Diligence ) >= 2 ) && ( BIT_CHK( 2659 ) == 0 ) ) && ( CHECK_TIME_SPAN( 4, 23, 2, 29 ) == 1 ) )
+            {
+                MSG( TOIRE_ORIDURU );
+                goto _1227;
+            }
+
+            var121 = ( var121 + 1 );
+        }
+        else if ( var120 < 40 )
+        {
+            
+            if ( ( ( GET_SOCIAL_STAT_LEVEL( SocialStat.Understanding ) == 5 ) && ( BIT_CHK( 2662 ) == 0 ) ) && ( CHECK_TIME_SPAN( 5, 25, 2, 29 ) == 1 ) )
+            {
+                MSG( TOIRE_KATEI );
+                goto _1227;
+            }
+
+            var121 = ( var121 + 1 );
+        }
+        else if ( var120 < 50 )
+        {
+            
+            if ( ( GET_SL_LEVEL( 13 ) == 1 ) && ( BIT_CHK( 261 ) == 0 ) )
+            {
+                
+                if ( GET_FIELD_MAJOR() == 6 )
+                {
+                    MSG( TOIRE_KITUNE );
+                }
+                else 
+                {
+                    MSG( JINJYA_KITUNE );
+                }
+
+                goto _1227;
+            }
+
+            var121 = ( var121 + 1 );
+        }
+        else if ( var120 < 130 )
+        {
+            
+            if ( ( ( ( ( ( ( ( ( GET_SL_LEVEL( 13 ) == 2 ) && ( BIT_CHK( 268 ) == 0 ) ) || ( ( GET_SL_LEVEL( 13 ) == 3 ) && ( BIT_CHK( 275 ) == 0 ) ) ) || ( ( GET_SL_LEVEL( 13 ) == 4 ) && ( BIT_CHK( 281 ) == 0 ) ) ) || ( ( GET_SL_LEVEL( 13 ) == 5 ) && ( BIT_CHK( 285 ) == 0 ) ) ) || ( ( GET_SL_LEVEL( 13 ) == 6 ) && ( BIT_CHK( 291 ) == 0 ) ) ) || ( ( GET_SL_LEVEL( 13 ) == 7 ) && ( BIT_CHK( 296 ) == 0 ) ) ) || ( ( GET_SL_LEVEL( 13 ) == 8 ) && ( BIT_CHK( 297 ) == 0 ) ) ) || ( ( ( GET_SL_LEVEL( 13 ) == 9 ) && ( BIT_CHK( 303 ) == 0 ) ) && ( BIT_CHK( 2542 ) == 0 ) ) )
+            {
+                
+                if ( GET_FIELD_MAJOR() == 6 )
+                {
+                    MSG( TOIRE_KITUNE2 );
+                }
+                else 
+                {
+                    MSG( JINJYA_KITUNE2 );
+                }
+
+                goto _1227;
+            }
+
+            var121 = ( var121 + 1 );
+        }
+        else if ( var120 < 140 )
+        {
+            
+            if ( ( CHECK_TIME_SPAN( 5, 30, 11, 22 ) == 1 ) || ( CHECK_TIME_SPAN( 12, 26, 2, 7 ) == 1 ) )
+            {
+                MSG( TOIRE_TUUHAN );
+                goto _1227;
+            }
+
+            var121 = ( var121 + 1 );
+        }
+        else if ( var120 < 150 )
+        {
+            
+            if ( ( ( CHECK_TIME_SPAN( 10, 8, 2, 29 ) == 1 ) && ( EVT_FUNCTION_0002( 14 ) == 0 ) ) && ( EVT_FUNCTION_0002( 15 ) == 0 ) )
+            {
+                MSG( TOIRE_NAOTO );
+                goto _1227;
+            }
+
+            var121 = ( var121 + 1 );
+        }
+        else if ( var120 < 160 )
+        {
+            
+            if ( ( CHECK_TIME_SPAN( 6, 6, 2, 29 ) == 1 ) && ( EVT_FUNCTION_0002( 10 ) == 0 ) )
+            {
+                MSG( TOIRE_KANJI );
+                goto _1227;
+            }
+
+            var121 = ( var121 + 1 );
+        }
+        else if ( var120 < 170 )
+        {
+            
+            if ( ( ( CHECK_TIME_SPAN( 4, 19, 2, 29 ) == 1 ) && ( EVT_FUNCTION_0002( 0x10 ) == 0 ) ) && ( EVT_FUNCTION_0002( 17 ) == 0 ) )
+            {
+                MSG( TOIRE_UNDOUBU );
+                goto _1227;
+            }
+
+            var121 = ( var121 + 1 );
+        }
+        else if ( var120 < 180 )
+        {
+            
+            if ( ( ( ( ( CHECK_TIME_SPAN( 4, 25, 2, 29 ) == 1 ) && ( EVT_FUNCTION_0002( 25 ) == 0 ) ) && ( EVT_FUNCTION_0002( 26 ) == 0 ) ) && ( EVT_FUNCTION_0002( 27 ) == 0 ) ) && ( EVT_FUNCTION_0002( 28 ) == 0 ) )
+            {
+                MSG( TOIRE_BUNKABU );
+                goto _1227;
+            }
+
+            var121 = ( var121 + 1 );
+        }
+        else if ( var120 < 190 )
+        {
+            
+            if ( ( ( ( ( GET_SOCIAL_STAT_LEVEL( SocialStat.Courage ) < 3 ) && ( EVT_FUNCTION_0002( 21 ) == 0 ) ) && ( EVT_FUNCTION_0002( 22 ) == 0 ) ) && ( BIT_CHK( 1553 ) == 1 ) ) && ( BIT_CHK( 2515 ) == 1 ) )
+            {
+                MSG( TOIRE_MANAGER );
+                goto _1227;
+            }
+
+            var121 = ( var121 + 1 );
+        }
+        else if ( var120 < 200 )
+        {
+            
+            if ( ( ( ( GET_SOCIAL_STAT_LEVEL( SocialStat.Understanding ) < 3 ) && ( EVT_FUNCTION_0002( 18 ) == 0 ) ) && ( CHECK_TIME_SPAN( 6, 9, 2, 29 ) == 1 ) ) && ( BIT_CHK( 2288 ) == 1 ) )
+            {
+                MSG( TOIRE_OTOUTO );
+                goto _1227;
+            }
+
+            var121 = ( var121 + 1 );
+        }
+        else if ( var120 < 220 )
+        {
+            
+            if ( ( ( GET_SL_LEVEL( 2 ) == 3 ) && ( GET_SOCIAL_STAT_LEVEL( SocialStat.Expression ) < 3 ) ) && ( BIT_CHK( 2292 ) == 1 ) )
+            {
+                MSG( TOIRE_NANAKO );
+                goto _1227;
+            }
+            else if ( ( ( GET_SL_LEVEL( 2 ) == 5 ) && ( GET_SOCIAL_STAT_LEVEL( SocialStat.Expression ) < 5 ) ) && ( BIT_CHK( 2293 ) == 1 ) )
+            {
+                MSG( TOIRE_NANAKO );
+                goto _1227;
+            }
+
+            var121 = ( var121 + 1 );
+        }
+        else if ( var120 < 250 )
+        {
+            
+            if ( ( ( GET_SL_LEVEL( 8 ) == 1 ) && ( GET_SOCIAL_STAT_LEVEL( SocialStat.Expression ) < 2 ) ) && ( BIT_CHK( 2289 ) == 1 ) )
+            {
+                MSG( TOIRE_DOUJIMA );
+                goto _1227;
+            }
+            else if ( ( ( GET_SL_LEVEL( 8 ) == 4 ) && ( GET_SOCIAL_STAT_LEVEL( SocialStat.Expression ) < 3 ) ) && ( BIT_CHK( 2290 ) == 1 ) )
+            {
+                MSG( TOIRE_DOUJIMA );
+                goto _1227;
+            }
+            else if ( ( ( GET_SL_LEVEL( 8 ) == 5 ) && ( GET_SOCIAL_STAT_LEVEL( SocialStat.Expression ) < 4 ) ) && ( BIT_CHK( 2291 ) == 1 ) )
+            {
+                MSG( TOIRE_DOUJIMA );
+                goto _1227;
+            }
+
+            var121 = ( var121 + 1 );
+        }
+        else if ( var120 < 260 )
+        {
+            
+            if ( GET_ITEM( ( 0x0400 + 0x20 ) ) == 1 )
+            {
+                MSG( TOIRE_TURI );
+                goto _1227;
+            }
+
+            var121 = ( var121 + 1 );
+        }
+        else if ( var120 < 270 )
+        {
+            
+            if ( GET_CNT( 100 ) >= 1 )
+            {
+                MSG( TOIRE_ORIDURU_OK );
+                goto _1227;
+            }
+
+            var121 = ( var121 + 1 );
+        }
+        else if ( var120 < 280 )
+        {
+            
+            if ( ( BIT_CHK( 1559 ) == 0 ) && ( BIT_CHK( 1808 ) == 1 ) )
+            {
+                
+                if ( ( BIT_CHK( 12 ) == 1 ) || ( BIT_CHK( 13 ) == 1 ) )
+                {
+                    MSG( TOIRE_GETABAKO_INFO );
+                    goto _1227;
+                }
+
+            }
+
+            var121 = ( var121 + 1 );
+        }
+        else if ( var120 < 290 )
+        {
+            
+            if ( ( CHECK_TIME_SPAN( 6, 9, 2, 29 ) == 1 ) && ( BIT_CHK( 3246 ) == 0 ) )
+            {
+                MSG( TOIRE_BIKE_NEAR );
+                goto _1227;
+            }
+
+            var121 = ( var121 + 1 );
+        }
+        else if ( var120 < 310 )
+        {
+            
+            if ( ( ( CHECK_TIME_SPAN( 6, 9, 2, 29 ) == 1 ) && ( BIT_CHK( 3246 ) == 1 ) ) && ( BIT_CHK( 3252 ) == 0 ) )
+            {
+                
+                if ( GET_SOCIAL_STAT_LEVEL( SocialStat.Courage ) >= 3 )
+                {
+                    MSG( TOIRE_BIKE_FAR_1 );
+                }
+                else 
+                {
+                    MSG( TOIRE_BIKE_FAR_2 );
+                }
+
+                goto _1227;
+            }
+
+            var121 = ( var121 + 1 );
+        }
+        else if ( var120 < 350 )
+        {
+            
+            if ( ( BIT_CHK( 3280 ) == 1 ) && ( BIT_CHK( 3299 ) == 0 ) )
+            {
+                
+                if ( GET_CNT( 176 ) != 0 )
+                {
+                    
+                    if ( BIT_CHK( 3265 ) == 1 )
+                    {
+                        MSG( TOIRE_FARM_SEEDLING );
+                    }
+                    else if ( ( ( ( ( ( ( ( BIT_CHK( 3267 ) == 1 ) || ( BIT_CHK( 3268 ) == 1 ) ) || ( BIT_CHK( 3269 ) == 1 ) ) || ( BIT_CHK( 3270 ) == 1 ) ) || ( BIT_CHK( 3271 ) == 1 ) ) || ( BIT_CHK( 3272 ) == 1 ) ) || ( BIT_CHK( 3273 ) == 1 ) ) || ( BIT_CHK( 3274 ) == 1 ) )
+                    {
+                        var123 = ( GET_CNT( 173 ) - GET_CNT( 174 ) );
+                        
+                        if ( var123 >= -7 )
+                        {
+                            MSG( TOIRE_FARM_NUTS );
+                        }
+                        else 
+                        {
+                            MSG( TOIRE_FARM_SEASONEND_SOO );
+                        }
+
+                    }
+
+                }
+                else 
+                {
+                    MSG( TOIRE_FARM_NO_PLANT );
+                }
+
+                goto _1227;
+            }
+
+            var121 = ( var121 + 1 );
+        }
+        else if ( var120 < 360 )
+        {
+            
+            if ( ( BIT_CHK( 3508 ) == 1 ) && ( GET_CNT( 215 ) < 1 ) )
+            {
+                MSG( TOIRE_MUSITORI );
+                goto _1227;
+            }
+
+            var121 = ( var121 + 1 );
+        }
+        else if ( var120 < 370 )
+        {
+            
+            if ( BIT_CHK( 3252 ) == 1 )
+            {
+                MSG( TOIRE_GOTO_SEA );
+                goto _1227;
+            }
+
+            var121 = ( var121 + 1 );
+        }
+        else if ( ( GET_ITEM( ( 0x0200 + 246 ) ) == 0 ) && ( EVT_FUNCTION_002F( 0, 2, 0 ) != 0 ) )
+        {
+            MSG( TOIRE_DOKUSYO );
+            goto _1227;
+        }
+
+        var121 = ( var121 + 1 );
+        
+        if ( var121 == 0x10 )
+        {
+            
+            if ( CHECK_TIME_SPAN( 11, 6, 12, 25 ) == 1 )
+            {
+                MSG( TOIRE_HANYOU );
+            }
+            else 
+            {
+                MSG( TOIRE_REIZOU );
+            }
+
+            goto _1227;
+        }
+
+        goto _1226;
+    }
+
+    _1227:
+}

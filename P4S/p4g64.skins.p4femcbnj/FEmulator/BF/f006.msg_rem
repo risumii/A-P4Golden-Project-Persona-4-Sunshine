@@ -1,0 +1,173 @@
+[msg TOIRE]
+[s]> This is the women's bathroom.[n][w][e]
+
+[sel TOIRE_SEL top]
+[s]Enter[e]
+[s]I don't need to go[e]
+
+[msg TOIRE2]
+[s]> ...[n][w][e]
+[s]> ......[n][w][e]
+[s]> You use the time to reflect...[n][w][e]
+
+[msg TOIRE_TEST]
+[s]> Tests are coming up soon.[n][w][e]
+[s]> Maybe you should study so you're[n]well-prepared...[n][w][e]
+
+[msg TOIRE_HONYAKU]
+[s]> You feel your [clr 1]Knowledge[clr 0] has improved[n]recently.[n][w][e]
+[s]> Maybe you should look for a part-time[n]job that requires [clr 1]Knowledge[clr 0].[n][w][e]
+
+[msg TOIRE_ORIDURU]
+[s]> You feel your [clr 1]Diligence[clr 0] has improved[n]recently.[n][w][e]
+[s]> Maybe you should look for a part-time[n]job that requires [clr 1]Diligence[clr 0].[n][w][e]
+
+[msg TOIRE_BYOUIN]
+[s]> You feel that your [clr 1]Diligence[clr 0] is higher[n]than average.[n][w][e]
+[s]> Maybe you should look for a part-time[n]job that requires [clr 1]Diligence[clr 0].[n][w][e]
+
+[msg TOIRE_KATEI]
+[s]> You feel that your [clr 1]Understanding[clr 0] is[n]exceptionally high.[n][w][e]
+[s]> Maybe you should look for a part-time[n]job that requires [clr 1]Understanding[clr 0].[n][w][e]
+
+[msg TOIRE_KITUNE]
+[s]> You wonder how the fox at the shrine[n]is doing...[n][w][e]
+[s]> Maybe you should pay it a visit...[n][w][e]
+
+[msg TOIRE_KITUNE2]
+[s]> You wonder how the fox at the shrine[n]is doing...[n][w][e]
+[s]> It may have another request for you...[n][w][e]
+
+[msg JINJYA_KITUNE]
+[s]> You wonder how the fox at the shrine[n]is doing...[n][w][e]
+[s]> Maybe you should pay it a visit during[n]the day...[n][w][e]
+
+[msg JINJYA_KITUNE2]
+[s]> You wonder how the fox at the shrine[n]is doing...[n][w][e]
+[s]> It may have another request for you...[n]Maybe you should pay it a visit during[n]the day...[n][w][e]
+
+[msg TOIRE_TUUHAN]
+[s]> You remember that the home shopping[n]program is on Sunday afternoons...[n][w][e]
+[s]> What kind of merchandise is going to[n]be on sale this time...?[n][w][e]
+
+[msg TOIRE_NAOTO]
+[s]> You don't seem to have many chances to[n]converse with Naoto.[n][w][e]
+[s]> Perhaps your relationship could grow[n]stronger if there was a catalyst...[n][w][e]
+
+[msg TOIRE_KANJI]
+[s]> You don't seem to have many chances to[n]converse with Kanji.[n][w][e]
+[s]> Perhaps your relationship could grow[n]stronger if there was a catalyst...[n][w][e]
+
+[msg TOIRE_UNDOUBU]
+[s]> You are able to join a sports team.[n]You remembered that the clubs offer[n]tours to potential members.[n][w][e]
+
+[msg TOIRE_BUNKABU]
+[s]> You are able to join a cultural club.[n]You remembered that the clubs offer[n]tours to potential members.[n][w][e]
+
+[msg TOIRE_MANAGER]
+[s]> You don't seem to have many chances to[n]converse with your manager, Ai Ebihara.[n][w][e]
+[s]> Perhaps your relationship could grow[n]stronger if you were more [clr 1]courageous[clr 0]...[n][w][e]
+
+[msg TOIRE_OTOUTO]
+[s]> You don't seem to have many chances to[n]converse with Saki Konishi's little[n]brother.[n][w][e]
+[s]> Perhaps your relationship could grow[n]stronger if you were more[n][clr 1]understanding[clr 0]...[n][w][e]
+
+[msg TOIRE_YUK]
+[s]> In order to become more intimate with[n]someone, you realize you'll have to work[n]on your [clr 1]Courage[clr 0]...[n][w][e]
+
+[msg TOIRE_DEN]
+[s]> You realize that to mend your[n]relationship, you may need to learn how[n]to [clr 1]express[clr 0] yourself better...[n][w][e]
+
+[msg TOIRE_NANAKO]
+[s]> In order to become better friends with[n]Nanako, you realize you may have to work[n]on your [clr 1]Expression[clr 0]...[n][w][e]
+
+[msg TOIRE_DOUJIMA]
+[s]> In order to become better friends with[n]your uncle, you realize you may have to[n]work on your [clr 1]Expression[clr 0]...[n][w][e]
+
+[msg TOIRE_TURI]
+[s]> You wonder how the old fisherman is[n]doing...[n][w][e]
+
+[msg TOIRE_HUUTOU_OK]
+[s]> Is there a knack to envelop constructing?[n][w][e]
+
+[msg TOIRE_HONYAKU_OK]
+[s]> Is there a knack to translating?[n][w][e]
+
+[msg TOIRE_ORIDURU_OK]
+[s]> You remembered that you haven't[n]finished making the paper cranes...[n][w][e]
+[s]> You get excited as you wonder who is[n]going to receive them...[n][w][e]
+
+[msg TOIRE_GETABAKO_INFO]
+[s]> You can't help but think that you[n]became a little more popular after you[n]scored so highly on the last exam.[n][w][e]
+[s]> You wonder if maybe there's something[n]in your shoe locker...[n][w][e]
+
+[msg TOIRE_BIKE_NEAR]
+[s]> You realize that you haven't ridden[n]your scooter that much, despite getting[n]your license.[n][w][e]
+[s]> Perhaps you should take your scooter[n]out for a ride around town...[n][w][e]
+
+[msg TOIRE_BIKE_FAR_1]
+[s]> You realize that you haven't ridden[n]your scooter that much, despite getting[n]your license.[n][w][e]
+[s]> Perhaps you should go for a long ride[n]on your scooter...[n][w][e]
+
+[msg TOIRE_BIKE_FAR_2]
+[s]> You feel like you need more [clr 1]courage[clr 0][n]before you can take your bike out on[n]a long ride...[n][w][e]
+
+[msg TOIRE_FARM_NO_PLANT]
+[s]> You realize that you're not doing[n]anything with your garden.[n][w][e]
+[s]> Maybe you should try growing[n]something...[n][w][e]
+
+[msg TOIRE_FARM_SEEDLING]
+[s]> You remember that you're growing[n]something in the garden. You should[n]tend to it sometime...[n][w][e]
+
+[msg TOIRE_FARM_NUTS]
+[s]> Come to think of it, the vegetables[n]you are growing should be ripe soon.[n][w][e]
+[s]> You should harvest them...[n][w][e]
+
+[msg TOIRE_FARM_SEASONEND_SOO]
+[s]> Come to think of it, the vegetables[n]you are growing should have ripened a[n]while ago.[n][w][e]
+[s]> You should harvest them before you[n]forget...[n][w][e]
+
+[msg TOIRE_MUSITORI]
+[s]> Come to think of it, you have yet to[n]collect bugs today...[n][w][e]
+[s]> You should go catch some...[n][w][e]
+
+[msg TOIRE_GOTO_SEA]
+[s]> You remember that you can take long[n]rides on your scooter.[n][w][e]
+[s]> Maybe you should visit the beach one[n]day...[n][w][e]
+
+[msg TOIRE_DOKUSYO]
+[s]> You recall that you haven't finished[n]your book yet. Maybe you can read a[n]little when you get home...[n][w][e]
+
+[msg TOIRE_REIZOU]
+[s]> You wonder what kind of food is in the[n]fridge back home...[n][w][e]
+
+[msg TOIRE_HANYOU]
+[s]> No one is home again today...[n][w][e]
+[s]> ......[n][w][e]
+[s]> What are you going to do today...?[n][w][e]
+
+[msg TOIRE_ITEM_01]
+[s]> ...?[n][w][e]
+[s]> You found something unusual...[n][w][e]
+[s]> Obtained [item 3 1 797].[n][w][e]
+
+[msg TOIRE_ITEM_02]
+[s]> ...?[n][w][e]
+[s]> You found an unusual piece of paper...[n][w][e]
+[s]> Obtained [item 3 1 816].[n][w][e]
+
+[msg TOIRE_ITEM_03]
+[s]> ...?[n][w][e]
+[s]> Something was left on the corner of[n]the sink...[n][w][e]
+[s]> Obtained [item 3 1 771].[n][w][e]
+
+[msg YOUJI_NASI]
+[s]> You have no reason to go inside.[n][w][e]
+
+[msg MSG_JYOSI_TOIRE]
+[s]> This is the men's bathroom.[n][w][e]
+[s]> You're not allowed to enter...[n][w][e]
+
+[msg MSG_JYOSI_TOIRE_YUUKIMAX]
+[s]> This is the men's bathroom.[n][w][e]
+[s]> ...Even with the [clr 1]Courage[clr 0] you have, you[n]can't find it in yourself to go inside...[n][w][e]
